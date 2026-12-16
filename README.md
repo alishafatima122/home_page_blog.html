@@ -6,7 +6,7 @@ A simple and beginner-friendly HTML project that showcases the homepage of an on
 
 - Welcome hero section
 - Clean and simple layout
-- "Explore Courses" button linking to another page
+- "Explore Courses" button that jumps to the course list
 - List of popular courses
 - Basic CSS styling
 - Beginner-friendly HTML structure
@@ -21,8 +21,7 @@ A simple and beginner-friendly HTML project that showcases the homepage of an on
 ```
 Online-Education-Platform/
 │
-├── index.html
-├── blog.html
+├── home_page_blog.html
 └── README.md
 ```
 
@@ -41,8 +40,8 @@ This project was created to practice:
 ## 🚀 How to Run
 
 1. Download or clone this repository.
-2. Open `index.html` in any web browser.
-3. Click the **Explore Courses** button to navigate to the courses page (`blog.html`).
+2. Open `home_page_blog.html` in any web browser.
+3. Click the **Explore Courses** button to jump to the list of popular courses.
 
 ## 📌 Future Improvements
 
@@ -60,4 +59,3 @@ This project was created to practice:
 ---
 
 This project was created for learning HTML and CSS while practicing the fundamentals of web development.
-````
