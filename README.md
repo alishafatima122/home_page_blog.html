@@ -32,7 +32,7 @@ This project was created to practice:
 - HTML page structure
 - Headings and paragraphs
 - Lists (`<ul>` and `<li>`)
-- Hyperlinks (`<a>`)
+- Jumping to a section with an `id`
 - Buttons
 - Internal CSS styling
 - Basic webpage layout
