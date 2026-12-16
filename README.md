@@ -1,6 +1,6 @@
 # 📚 Online Education Platform
 
-A simple and beginner-friendly HTML project that showcases the homepage of an online education platform. The page includes a welcoming hero section, a call-to-action button, and a list of popular courses.
+A simple and beginner-friendly HTML project for an online education platform. It has two pages: a homepage with a welcoming hero section, a call-to-action button and a list of popular courses, and a blog page about online education. The two pages link to each other.
 
 ## ✨ Features
 
@@ -8,6 +8,8 @@ A simple and beginner-friendly HTML project that showcases the homepage of an on
 - Clean and simple layout
 - "Explore Courses" button that jumps to the course list
 - List of popular courses
+- Blog page about online education, with a comparison table
+- Links between the homepage and the blog page
 - Basic CSS styling
 - Beginner-friendly HTML structure
 
@@ -21,7 +23,8 @@ A simple and beginner-friendly HTML project that showcases the homepage of an on
 ```
 Online-Education-Platform/
 │
-├── home_page_blog.html
+├── index.html          (homepage)
+├── blog_main_page.html (blog page)
 └── README.md
 ```
 
@@ -40,8 +43,9 @@ This project was created to practice:
 ## 🚀 How to Run
 
 1. Download or clone this repository.
-2. Open `home_page_blog.html` in any web browser.
+2. Open `index.html` in any web browser.
 3. Click the **Explore Courses** button to jump to the list of popular courses.
+4. Click **Read about online education** to open the blog page, and use **Home** there to come back.
 
 ## 📌 Future Improvements
 
