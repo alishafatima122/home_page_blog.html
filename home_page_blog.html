@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta charset="UTF-8">
         <title>Online Education Platform</title>
         <style>
             body{
@@ -18,9 +19,8 @@
         <div class="hero">
             <h1>Welcome to Our Online Education Platform</h1>
             <p>Learn from anywhere, anytime. Start your learning journey today!</p>
-            <a href = "#courses">
-            <button>Explore Courses</button>
-            </a>
+            <!-- a button can't go inside a link, so the button itself jumps to the courses -->
+            <button onclick="location.href='#courses'">Explore Courses</button>
         </div>
         <h2 id="courses">POPULAR COURSES</h2>
         <ul>
