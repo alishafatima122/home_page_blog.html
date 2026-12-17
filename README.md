@@ -2,6 +2,8 @@
 
 A simple and beginner-friendly HTML project for an online education platform. It has two pages: a homepage with a welcoming hero section, a call-to-action button and a list of popular courses, and a blog page about online education. The two pages link to each other.
 
+**Live site:** https://alishafatima122.github.io/home_page_blog.html/
+
 ## ✨ Features
 
 - Welcome hero section
